@@ -1,0 +1,98 @@
+.works {
+  padding-block: var(--space-section);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.works__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: var(--space-12);
+  flex-wrap: wrap;
+  gap: var(--space-4);
+}
+
+.works__label {
+  font-size: var(--text-xs);
+  letter-spacing: var(--tracking-wide);
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-4);
+}
+
+.works__heading {
+  font-size: var(--text-2xl);
+  font-weight: 500;
+  line-height: var(--leading-tight);
+  letter-spacing: var(--tracking-tight);
+}
+
+.works__list {
+  display: grid;
+  gap: 1px;
+  background: var(--color-border);
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.work-item {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: var(--space-6);
+  padding: var(--space-6) 0;
+  background: var(--color-bg);
+  cursor: pointer;
+  transition: background var(--duration-fast) var(--ease-out);
+}
+
+.work-item:hover {
+  background: var(--color-surface);
+}
+
+.work-item__number {
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+  font-variant-numeric: tabular-nums;
+  min-width: 2ch;
+}
+
+.work-item__title {
+  font-size: var(--text-lg);
+  font-weight: 400;
+  letter-spacing: var(--tracking-tight);
+  transition: transform var(--duration-normal) var(--ease-out);
+}
+
+.work-item:hover .work-item__title {
+  transform: translateX(4px);
+}
+
+.work-item__meta {
+  display: flex;
+  gap: var(--space-4);
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.work-item__tag {
+  font-size: var(--text-xs);
+  letter-spacing: var(--tracking-wide);
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.work-item__year {
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 640px) {
+  .work-item {
+    grid-template-columns: auto 1fr;
+  }
+  .work-item__meta {
+    display: none;
+  }
+}
